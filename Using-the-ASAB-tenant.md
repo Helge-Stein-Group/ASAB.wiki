@@ -1,0 +1,1 @@
+For using ASAB with FINALES using the ASAB FINALES tenant, please refer to the repository of the tenant: https://github.com/BIG-MAP/FINALES_ASAB_tenant
